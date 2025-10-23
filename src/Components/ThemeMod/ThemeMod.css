@@ -1,0 +1,50 @@
+
+  .theme__wrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 4px;
+  }
+  .theme__toggle {
+    position: relative;
+    display: inline-block;
+    height: 34px;
+    width: 60px;
+  }
+  .theme__toggle input {
+    display: none;
+  }
+  .theme__slider {
+    background-color: #ccc;
+    position: absolute;
+    cursor: pointer;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    top: 0;
+    transition: 0.4s;
+  }
+  .theme__slider:before {
+    background-color: #fff;
+    bottom: 4px;
+    content: "";
+    height: 26px;
+    left: 4px;
+    position: absolute;
+    transition: 0.4s;
+    width: 26px;
+  }
+  input:checked + .theme__slider:before {
+    transform: translateX(26px);
+  }
+
+  input:checked + .theme__slider {
+    background-color: cornflowerblue;
+  }
+  .theme__slider.round {
+    border-radius: 34px;
+  }
+  
+  .theme__slider.round:before {
+    border-radius: 50%;
+  }

@@ -1,0 +1,92 @@
+.task{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    border: 1px solid var(--font-color);
+    border-radius: 10px;
+    gap: 20px;
+}
+.task__section {
+    gap: 10px;
+    padding: 10px;
+    justify-self: center;
+    text-align: center;
+}
+.task__section-left {
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    align-self: center;
+    width: 100%;
+}
+.task__section:last-child {
+    display: flex;
+    flex-direction: column;
+}
+.task__state {
+justify-self: flex-start;
+text-align: left;
+}
+.task__text {
+    max-width: 900px;
+    width: 100%;
+}
+.task__date {
+    font-size: 12px;
+    color: #888;
+    margin: 4px 0 0;
+  }
+  .task__button {
+    width: 200px;
+    
+  }
+  .task__status {
+    font-size: 14px;
+    font-weight: 500;
+    padding: 4px 8px;
+    border-radius: 4px;
+    display: inline-block;
+    margin-top: 8px;
+    left: 0
+  }
+  
+  .task__status_completed {
+    background: #e6f7e6;
+    color: #2e7d32;
+  }
+  
+  .task__status_active {
+    background: #fff3e0;
+    color: #ed6c02;
+  }
+
+  @media (max-width: 767px) {
+  .task{
+    max-width: 400px;
+    width: 100%; /* чтобы блок адаптировался, но не превышал 400px */
+    flex-wrap: wrap;
+   
+  }
+  .task__text, 
+  .task__title {
+    max-width: 390px;
+    width: 100%;
+    max-height: 300px;
+    height: 100%;
+    overflow-wrap: break-word; 
+    white-space: normal;
+   
+  }
+  .task__section:last-child {
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+     max-width: 390px;
+    width: 100%;
+  }
+  .task__button {
+    max-width: 150px;
+    
+  }
+}

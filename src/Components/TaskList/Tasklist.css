@@ -1,0 +1,85 @@
+.tasklist__filter-label {
+    color: var(--font-color);
+  }
+.tasklist__header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+  .tasklist__items {
+      max-width: 1880px;
+      width: 100%;
+      margin: 0 auto;
+      display: grid;
+      justify-items: center;
+      grid-template-columns: repeat(auto-fit, minmax( 1fr));
+      gap: 20px 17px;
+  
+  }
+  .tasklist__filters {
+    margin-bottom: 20px;
+  }
+  
+  .tasklist__filter-label {
+    margin-right: 10px;
+  }
+  
+  
+  .tasklist__no-results {
+    text-align: center;
+    color: var(--font-color);
+  }
+  .tasklist__button {
+    padding: 8px 12px;
+    font-size: 14px;
+    border-radius: 4px;
+    border: 1px solid var(--font-color);
+  }
+  .tasklist__filters {
+    margin-bottom: 20px;
+  }
+  
+  .tasklist__filter-label {
+    font-weight: 500;
+    margin-bottom: 10px;
+    display: block;
+  }
+  
+  .tasklist__category-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+  .tasklist__category-btn {
+    padding: 8px 16px;
+    border: 1px solid var(--font-color);
+    background-color: transparent;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s ease;
+  }
+  
+  
+  .tasklist__category-btn_active {
+    background-color: #EB5757;
+    ;
+    color: #fff;
+    ;
+  }
+  .tasklist__category-btn_add {
+    background-color: green;
+  }
+  @media (max-width: 767px) {
+    .tasklist__category-list {
+      justify-content: center;
+      padding-bottom: 10px;
+    }
+ .tasklist__title {
+    font-size: 24px; 
+  }
+}
